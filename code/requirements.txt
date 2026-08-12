@@ -1,4 +1,3 @@
-# Same stack as the SHROOM VLM track; install on top of your torch+CUDA venv.
 transformers>=4.49
 accelerate>=0.30
 qwen-vl-utils>=0.0.8
